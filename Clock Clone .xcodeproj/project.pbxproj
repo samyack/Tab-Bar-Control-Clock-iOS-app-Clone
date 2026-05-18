@@ -7,16 +7,16 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		A876B59E2F90CDEC00E4F21A /* Tab Bar Control Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tab Bar Control Example.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A876B59E2F90CDEC00E4F21A /* Clock Clone .app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Clock Clone .app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		A876B5B02F90CDEE00E4F21A /* Exceptions for "Tab Bar Control Example" folder in "Tab Bar Control Example" target */ = {
+		A876B5B02F90CDEE00E4F21A /* Exceptions for "Tab Bar Control Example" folder in "Clock Clone " target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = A876B59D2F90CDEC00E4F21A /* Tab Bar Control Example */;
+			target = A876B59D2F90CDEC00E4F21A /* Clock Clone  */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -24,7 +24,7 @@
 		A876B5A02F90CDEC00E4F21A /* Tab Bar Control Example */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				A876B5B02F90CDEE00E4F21A /* Exceptions for "Tab Bar Control Example" folder in "Tab Bar Control Example" target */,
+				A876B5B02F90CDEE00E4F21A /* Exceptions for "Tab Bar Control Example" folder in "Clock Clone " target */,
 			);
 			path = "Tab Bar Control Example";
 			sourceTree = "<group>";
@@ -53,7 +53,7 @@
 		A876B59F2F90CDEC00E4F21A /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A876B59E2F90CDEC00E4F21A /* Tab Bar Control Example.app */,
+				A876B59E2F90CDEC00E4F21A /* Clock Clone .app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A876B59D2F90CDEC00E4F21A /* Tab Bar Control Example */ = {
+		A876B59D2F90CDEC00E4F21A /* Clock Clone  */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A876B5B12F90CDEE00E4F21A /* Build configuration list for PBXNativeTarget "Tab Bar Control Example" */;
+			buildConfigurationList = A876B5B12F90CDEE00E4F21A /* Build configuration list for PBXNativeTarget "Clock Clone " */;
 			buildPhases = (
 				A876B59A2F90CDEC00E4F21A /* Sources */,
 				A876B59B2F90CDEC00E4F21A /* Frameworks */,
@@ -76,11 +76,11 @@
 			fileSystemSynchronizedGroups = (
 				A876B5A02F90CDEC00E4F21A /* Tab Bar Control Example */,
 			);
-			name = "Tab Bar Control Example";
+			name = "Clock Clone ";
 			packageProductDependencies = (
 			);
 			productName = "Tab Bar Control Example";
-			productReference = A876B59E2F90CDEC00E4F21A /* Tab Bar Control Example.app */;
+			productReference = A876B59E2F90CDEC00E4F21A /* Clock Clone .app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A876B5992F90CDEC00E4F21A /* Build configuration list for PBXProject "Tab Bar Control Example" */;
+			buildConfigurationList = A876B5992F90CDEC00E4F21A /* Build configuration list for PBXProject "Clock Clone " */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A876B59D2F90CDEC00E4F21A /* Tab Bar Control Example */,
+				A876B59D2F90CDEC00E4F21A /* Clock Clone  */,
 			);
 		};
 /* End PBXProject section */
@@ -314,7 +314,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A876B5992F90CDEC00E4F21A /* Build configuration list for PBXProject "Tab Bar Control Example" */ = {
+		A876B5992F90CDEC00E4F21A /* Build configuration list for PBXProject "Clock Clone " */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A876B5B42F90CDEE00E4F21A /* Debug */,
@@ -323,7 +323,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A876B5B12F90CDEE00E4F21A /* Build configuration list for PBXNativeTarget "Tab Bar Control Example" */ = {
+		A876B5B12F90CDEE00E4F21A /* Build configuration list for PBXNativeTarget "Clock Clone " */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A876B5B22F90CDEE00E4F21A /* Debug */,
